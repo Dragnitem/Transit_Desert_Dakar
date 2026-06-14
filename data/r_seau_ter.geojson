@@ -1,0 +1,846 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.419633,
+          14.733968
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare dalifort nord",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "gare dalifort Nord"
+      },
+      "id": "mnvNy"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.418241,
+          14.734385
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare dalifort sud",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare Dalifort Sud",
+        "description": "Gare Dalifort Sud"
+      },
+      "id": "ndLhu"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.229481,
+          14.69752
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Peru",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Bargny",
+        "description": "Gare de Bargny"
+      },
+      "id": "3XosI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.402167,
+          14.74009
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de baux maraichers Nord",
+        "description": "Gare de baux maraichers Nord"
+      },
+      "id": "ikFC2"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.402817,
+          14.739503
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare baux maraicher sud",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de baux maraichers Sud",
+        "description": "Gare de baux maraichers Sud"
+      },
+      "id": "y7Chd"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.442389,
+          14.700104
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Colobane Nord",
+        "description": "Gare de Colobane Nord"
+      },
+      "id": "5O0fh"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.441311,
+          14.69807
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Peru",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Colobane Sud",
+        "description": "Gare de Colobane Sud"
+      },
+      "id": "wsiKt"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.433286,
+          14.675528
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Peru",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Dakar",
+        "description": "Gare de Dakar"
+      },
+      "id": "JFT6f"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.198238,
+          14.717195
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Peru",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de diamniadio"
+      },
+      "id": "S0U22"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.432012,
+          14.721442
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Hann",
+        "description": "Gare de Hann"
+      },
+      "id": "BCdsi"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.313664,
+          14.743872
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Peru",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Keur Mbaye Fall"
+      },
+      "id": "dLKjm"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.270336,
+          14.71568
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Peru",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Rufisque",
+        "description": "Gare de Rufisque"
+      },
+      "id": "y7Kkt"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.380711,
+          14.758261
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare de thiaroye",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de Thiaroye",
+        "description": "Gare de Thiaroye"
+      },
+      "id": "t6phj"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.355572,
+          14.76508
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare yeumbeul nord",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de yeumbeul nord",
+        "description": "Gare de yeumbeul nord"
+      },
+      "id": "is0NC"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.354779,
+          14.764828
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare yeumbeul sud",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare de yeumbeul Sud",
+        "description": "Gare de yeumbeul Sud"
+      },
+      "id": "klocx"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.392398,
+          14.749325
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare pikine sud",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare Pikine Nord",
+        "description": "Gare Pikine Nord"
+      },
+      "id": "aAFEN"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.391791,
+          14.749382
+        ]
+      },
+      "properties": {
+        "Nom gare": "gare pikine nord",
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "Gare Pikine Sud",
+        "description": "Gare Pikine Sud"
+      },
+      "id": "17GvC"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.283717,
+          14.722794
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Chocolate",
+          "iconUrl": "/uploads/pictogram/rail-24-white.png"
+        },
+        "name": "PNR Rufisque"
+      },
+      "id": "1TKI8"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.43342,
+            14.675777
+          ],
+          [
+            -17.43467,
+            14.678164
+          ],
+          [
+            -17.43549,
+            14.679586
+          ],
+          [
+            -17.436408,
+            14.6812
+          ],
+          [
+            -17.43673,
+            14.681828
+          ],
+          [
+            -17.436998,
+            14.682544
+          ],
+          [
+            -17.437545,
+            14.684064
+          ],
+          [
+            -17.438017,
+            14.685554
+          ],
+          [
+            -17.438511,
+            14.68682
+          ],
+          [
+            -17.43894,
+            14.687806
+          ],
+          [
+            -17.439541,
+            14.688916
+          ],
+          [
+            -17.440377,
+            14.690566
+          ],
+          [
+            -17.441118,
+            14.691988
+          ],
+          [
+            -17.441579,
+            14.693119
+          ],
+          [
+            -17.441869,
+            14.694334
+          ],
+          [
+            -17.441933,
+            14.69505
+          ],
+          [
+            -17.441622,
+            14.699605
+          ],
+          [
+            -17.441536,
+            14.701411
+          ],
+          [
+            -17.441515,
+            14.702418
+          ],
+          [
+            -17.441225,
+            14.708042
+          ],
+          [
+            -17.44101,
+            14.711259
+          ],
+          [
+            -17.440624,
+            14.712505
+          ],
+          [
+            -17.440195,
+            14.713418
+          ],
+          [
+            -17.43938,
+            14.714227
+          ],
+          [
+            -17.438822,
+            14.714725
+          ],
+          [
+            -17.438285,
+            14.714995
+          ],
+          [
+            -17.437663,
+            14.715286
+          ],
+          [
+            -17.436826,
+            14.715514
+          ],
+          [
+            -17.435925,
+            14.715908
+          ],
+          [
+            -17.435281,
+            14.716219
+          ],
+          [
+            -17.434831,
+            14.716676
+          ],
+          [
+            -17.434444,
+            14.717257
+          ],
+          [
+            -17.434015,
+            14.717901
+          ],
+          [
+            -17.431312,
+            14.723525
+          ],
+          [
+            -17.429595,
+            14.727032
+          ],
+          [
+            -17.428758,
+            14.728028
+          ],
+          [
+            -17.427793,
+            14.728734
+          ],
+          [
+            -17.425604,
+            14.730166
+          ],
+          [
+            -17.423437,
+            14.731431
+          ],
+          [
+            -17.421248,
+            14.73276
+          ],
+          [
+            -17.416677,
+            14.735623
+          ],
+          [
+            -17.413158,
+            14.737844
+          ],
+          [
+            -17.412128,
+            14.738155
+          ],
+          [
+            -17.409554,
+            14.738591
+          ],
+          [
+            -17.401185,
+            14.740127
+          ],
+          [
+            -17.400241,
+            14.740417
+          ],
+          [
+            -17.399404,
+            14.740915
+          ],
+          [
+            -17.397687,
+            14.742575
+          ],
+          [
+            -17.394555,
+            14.746684
+          ],
+          [
+            -17.393525,
+            14.74795
+          ],
+          [
+            -17.386336,
+            14.755275
+          ],
+          [
+            -17.384319,
+            14.756706
+          ],
+          [
+            -17.381766,
+            14.757951
+          ],
+          [
+            -17.374439,
+            14.761437
+          ],
+          [
+            -17.372695,
+            14.761727
+          ],
+          [
+            -17.37154,
+            14.761815
+          ],
+          [
+            -17.370796,
+            14.76197
+          ],
+          [
+            -17.368532,
+            14.762887
+          ],
+          [
+            -17.366359,
+            14.763641
+          ],
+          [
+            -17.365263,
+            14.763777
+          ],
+          [
+            -17.352991,
+            14.765115
+          ],
+          [
+            -17.351891,
+            14.765229
+          ],
+          [
+            -17.350776,
+            14.76526
+          ],
+          [
+            -17.350116,
+            14.765193
+          ],
+          [
+            -17.349274,
+            14.76498
+          ],
+          [
+            -17.347021,
+            14.764212
+          ],
+          [
+            -17.345932,
+            14.763834
+          ],
+          [
+            -17.344864,
+            14.763408
+          ],
+          [
+            -17.344177,
+            14.76289
+          ],
+          [
+            -17.343882,
+            14.762651
+          ],
+          [
+            -17.343614,
+            14.762376
+          ],
+          [
+            -17.342874,
+            14.761287
+          ],
+          [
+            -17.342429,
+            14.76069
+          ],
+          [
+            -17.341983,
+            14.760109
+          ],
+          [
+            -17.341683,
+            14.759762
+          ],
+          [
+            -17.341146,
+            14.759342
+          ],
+          [
+            -17.340438,
+            14.758932
+          ],
+          [
+            -17.33988,
+            14.75874
+          ],
+          [
+            -17.337826,
+            14.758299
+          ],
+          [
+            -17.33347,
+            14.75737
+          ],
+          [
+            -17.33214,
+            14.756997
+          ],
+          [
+            -17.329366,
+            14.755939
+          ],
+          [
+            -17.328014,
+            14.755005
+          ],
+          [
+            -17.325847,
+            14.753158
+          ],
+          [
+            -17.321641,
+            14.749278
+          ],
+          [
+            -17.32029,
+            14.748365
+          ],
+          [
+            -17.318895,
+            14.747804
+          ],
+          [
+            -17.317607,
+            14.747203
+          ],
+          [
+            -17.316062,
+            14.746186
+          ],
+          [
+            -17.314539,
+            14.744775
+          ],
+          [
+            -17.311664,
+            14.741455
+          ],
+          [
+            -17.307565,
+            14.73691
+          ],
+          [
+            -17.306085,
+            14.735374
+          ],
+          [
+            -17.303016,
+            14.733486
+          ],
+          [
+            -17.294691,
+            14.729003
+          ],
+          [
+            -17.282374,
+            14.722238
+          ],
+          [
+            -17.277825,
+            14.719768
+          ],
+          [
+            -17.271945,
+            14.716552
+          ],
+          [
+            -17.268941,
+            14.715638
+          ],
+          [
+            -17.267053,
+            14.715161
+          ],
+          [
+            -17.265744,
+            14.714725
+          ],
+          [
+            -17.264543,
+            14.713999
+          ],
+          [
+            -17.260659,
+            14.711799
+          ],
+          [
+            -17.25832,
+            14.710305
+          ],
+          [
+            -17.249694,
+            14.70522
+          ],
+          [
+            -17.246883,
+            14.703435
+          ],
+          [
+            -17.24478,
+            14.701816
+          ],
+          [
+            -17.242162,
+            14.69974
+          ],
+          [
+            -17.238708,
+            14.697125
+          ],
+          [
+            -17.236948,
+            14.696399
+          ],
+          [
+            -17.235403,
+            14.696212
+          ],
+          [
+            -17.233558,
+            14.696503
+          ],
+          [
+            -17.232163,
+            14.697001
+          ],
+          [
+            -17.214139,
+            14.703559
+          ],
+          [
+            -17.211671,
+            14.704369
+          ],
+          [
+            -17.210062,
+            14.70524
+          ],
+          [
+            -17.206349,
+            14.70854
+          ],
+          [
+            -17.202895,
+            14.711903
+          ],
+          [
+            -17.198453,
+            14.716095
+          ]
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "DarkRed",
+          "opacity": "0.7",
+          "weight": "8",
+          "smoothFactor": "3.5"
+        },
+        "name": "Ligne TER Dakar",
+        "description": "Ligne du TER De Dakar Diaminadio - AIBD"
+      },
+      "id": "TXfrk"
+    }
+  ]
+}
